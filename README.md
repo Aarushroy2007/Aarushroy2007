@@ -100,11 +100,13 @@ I enjoy improving my logical thinking through programming challenges and algorit
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aarushroy2007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aarushroy2007&theme=github_dark" width="100%" alt="Aarush Roy GitHub Profile Summary" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aarushroy2007&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aarushroy2007&theme=github_dark" width="49%" alt="Aarush Roy Repository Languages" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Aarushroy2007&theme=tokyonight&hide_border=true)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Aarushroy2007&theme=github_dark" width="49%" alt="Aarush Roy GitHub Statistics" />
+
+<img src="https://streak-stats.demolab.com?user=Aarushroy2007&theme=tokyonight&hide_border=true" width="100%" alt="Aarush Roy GitHub Contribution Streak" />
 
 </div>
 
