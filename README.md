@@ -108,18 +108,6 @@ I enjoy improving my logical thinking through programming challenges and algorit
 
 </div>
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rikverse&theme=github_dark" width="100%" alt="Rikverse GitHub Profile Summary" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rikverse&theme=github_dark" width="49%" alt="Rikverse Repository Languages" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rikverse&theme=github_dark" width="49%" alt="Rikverse GitHub Statistics" />
-
-</div>
-
 ## 🎯 What I'm Working Towards
 
 - Strengthening my foundations in Data Structures and Algorithms.
